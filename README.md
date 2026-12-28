@@ -156,6 +156,7 @@ Distinct versions and major splits (e.g., Lite / Verified / Pro / MultiLang) are
 
 | Benchmark | Date | # Tasks | Links |
 |---|---|---:|---|
+| **SafeSight Fresh Bug-Fix** | 2026‑12 | 30 | [Leaderboard](https://huggingface.co/spaces/safesightanalytics/safesight-fresh-bugfix-leaderboard) · [GitHub](https://github.com/safesightanalytics/safesight-agent) · [HF](https://huggingface.co/datasets/safesightanalytics/safesight-fresh-bugfix-leaderboard) |
 | **NL2Repo-Pro** | 2026‑11 | 150 | [Paper](https://arxiv.org/abs/2611.38050) · [GitHub](https://github.com/TokenWave-AI/NL2Repo-Pro) · [HF](https://huggingface.co/datasets/Tokenwave-AI/NL2Repo-Pro) |
 | **FrontierCode 2.0** | 2026‑10 | 132 | [Site](https://cognition.com/frontiercode) |
 | **Vals Code Migration v1.1** | 2026‑10 | 130 | [Site](https://www.vals.ai/benchmarks/code-migration-v1-1) · [GitHub samples](https://github.com/vals-ai/code-migration-public) · [HF samples](https://huggingface.co/datasets/vals-ai/code_migration) |
